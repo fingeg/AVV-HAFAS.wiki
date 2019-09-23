@@ -1,0 +1,1 @@
+* [HAFAS](https://avb.rmv.de/vergabeverfahren/b-2021-lmr/1-qsv-avb/QSV_Anhang%203e%20%28Anlage%2017_Anh%202a-d%20HAFAS%20Rohdatenformat%29_AVB.pdf/view)
