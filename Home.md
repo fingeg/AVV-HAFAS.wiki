@@ -1,2 +1,1 @@
-Welcome to the AVV-HAFAS wiki!
-The HAFAS wiki for the AVV Dataset.
+The [HAFAS wiki](https://github.com/fingeg/AVV-HAFAS/wiki/HAFAS) for the AVV Dataset.
